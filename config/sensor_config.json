@@ -1,0 +1,18 @@
+{
+  "sendIntervalSeconds": 10,
+  "sensors": [
+    {
+      "deviceId": "sensor-dows-lake",
+      "location": "Dow's Lake"
+    },
+    {
+      "deviceId": "sensor-fifth-avenue",
+      "location": "Fifth Avenue"
+    },
+    {
+      "deviceId": "sensor-nac",
+      "location": "NAC"
+    }
+  ]
+}
+
